@@ -1,0 +1,99 @@
+# Pi Network Node Implementations Features
+
+- Wallet
+  - Menmonic
+  - KeyPairs
+    - Private Keys
+      - Seed (WIF)
+      - Phrase
+    - Public Keys
+      - Md121...
+      - Muxed
+  - Encoding and Decoding
+  - Account
+    - ID
+    - Sequence
+      - Number
+      - Time
+      - Ledger
+    - Balances
+      - Asset
+      - Balance
+      - Issuer
+    - History 
+      - Transactions
+      - Operations
+      - Effects
+    - Claimables
+      - Lockups
+        - BalanceId
+        - Amount
+        - Last Update Ledger
+        - Last Update Ledger Time
+        - Unlock Date (Date Format)
+        - Unlock Time (Timestamp)
+        - Sponsor
+      - Stakes
+- Ledger
+  - Id (Sequence)
+  - Hash
+    - Id
+    - Previous
+  - Transactions
+    - Operations
+    - Failed
+    - Basefee
+  - Scripts
+    - Result XDR
+    - Fee XDR
+    - Effect XDR
+    - Encoded XDR
+- Operations
+  - 0
+    - create account
+      - Name : CreateAccountOperation
+      - Parameters: {1:AccountId, 2: 1 (start amount)}
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - ...x
+- Transactions
+  - Add Operations
+  - Set Account
+  - Set Preconditions
+  - Set Max Fee
+  - Set Fee Base
+  - Add Memo
+  - Sign (KeyPair, Network)
+  - Add to Ledger 
+    - SDK-(Horizon.api.endpoint) submit Transaction(tx.xdr)
+    - Node-(Container.node.miner) Mine new block (Add Transaction)
+- Networks
+  - Main
+    - decimals: 7
+    - assets: (native: pi)
+    - operations
+  - Test
+    - decimals: 5
+    - assets: (native:test-pi,alpha... Issuer)
+    - operations
+  - Test2
+- Nodes
+  - Host
+  - Miner
+  - Port Forwardings
+- Protocols
+  - web+pi:
+  - web+casso:
+  - bitcoin:
+  - ipfs:
+  - ws:
+  - ftp:
+  - ssh:
+  
